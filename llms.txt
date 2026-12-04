@@ -1,0 +1,9 @@
+# /Tayyab Event Decor/
+
+Canonical Origin: https://haseeb-demo.github.io/tayyab-event-decor
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/tayyab-event-decor/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/tayyab-event-decor/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/tayyab-event-decor/robots.txt): Crawler rules and permissions.
